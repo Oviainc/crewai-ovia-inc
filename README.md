@@ -6,32 +6,42 @@
 
 # CrewAI — Ovia Inc
 
-> **CrewAI** is the Ovia Inc fork of [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), a framework for orchestrating role-playing, autonomous AI agents.
+> **CrewAI** is the Ovia Inc fork of [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), a framework for orchestrating role-playing, autonomous AI agents. Upstream credit: the CrewAI team and the project contributors. Licence: MIT, preserved (see LICENSE). The code is unchanged from the fork point; the OVIA additions are limited to this header and repository metadata, unless stated otherwise. Forked Nov 15, 2026. Sync status, checked Nov 30, 2026: 2 commits ahead (this header), 107 behind upstream; no sync applied.
 
 ## What this project is
-CrewAI is an open-source Python framework for building production-ready multi-agent workflows, with Crews for autonomous collaboration and Flows for precise, event-driven control.
 
-  ## Why this project sits in the OVIA collection
+CrewAI is an open-source Python framework for building production-ready multi-agent workflows, with Crews for autonomous collaboration and Flows for precise, event-driven control. Agents take distinct roles, share context, and complete complex tasks together, while Flows give the same systems the structure of an event-driven application when the work needs exact sequencing and state.
 
-  CrewAI sits at the centre of the OVIA collection for AI agents: multi-agent orchestration, with agents in distinct roles sharing context to complete complex tasks together.
+## OVIA Inc Studio Lab
 
-  ## Story
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
 
-  CrewAI was selected from the OVIA standing shortlist and approved on November 15, 2026, on the strength of its own material: a widely used, actively developed framework for orchestrating role-playing, autonomous AI agents, with Crews for collaborative intelligence and Flows for event-driven control.
+CrewAI sits at the centre of the OVIA collection for AI agents: multi-agent orchestration is the pattern our managed operations are built on, and this framework is the most widely used open implementation of it. We keep the fork as the working reference for crew-shaped systems: role design, context sharing between agents, and the boundary between autonomous collaboration (Crews) and deterministic control (Flows) are the questions every multi-agent engagement turns on, and they are all exercised here.
 
-  ## OVIA modifications
+## Story
 
-  Forked from [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) on November 15, 2026.
+CrewAI was selected from the OVIA standing shortlist and approved on November 15, 2026, on the strength of its own material: a widely used, actively developed framework for orchestrating role-playing, autonomous AI agents, with Crews for collaborative intelligence and Flows for event-driven control. The project earned its place by adoption as much as by design: it is the framework a large share of working multi-agent systems are actually built on, which makes it the reference the lab measures other orchestration approaches against. The fork dates from the same November 15, 2026 pass that built out the agent shelf, and it has carried the full OVIA header since that day.
 
-  OVIA modifications are limited to this README section and repository metadata unless stated otherwise.
+## Languages
 
-  The code is unchanged from the fork point.
+### OVIA en français
 
-  Credit remains with the upstream authors, and the licence is preserved: MIT License.
+CrewAI est le fork, par Ovia Inc, de [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), un cadre pour orchestrer des agents IA autonomes qui jouent des rôles. Crédit en amont : l'équipe CrewAI et les contributeurs du projet. Licence MIT, conservée. Le code est inchangé depuis le point de fork (15 novembre 2026); les ajouts d'OVIA se limitent à cet en-tête et aux métadonnées du dépôt.
 
-  ---
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
 
-  <p align="center">
+CrewAI est un cadre Python libre pour construire des flux multi-agents prêts pour la production, avec les Crews pour la collaboration autonome et les Flows pour un contrôle précis, piloté par les événements. Il occupe le centre de notre collection d'agents IA : l'orchestration multi-agent est le motif sur lequel reposent nos opérations gérées, et ce cadre en est l'implémentation libre la plus utilisée. Nous le gardons comme référence de travail pour les systèmes en équipage : rôles, partage de contexte et frontière entre collaboration autonome et contrôle déterministe.
+
+### OVIA en español
+
+CrewAI es el fork, por Ovia Inc, de [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), un marco para orquestar agentes de IA autónomos que interpretan roles. Crédito original: el equipo de CrewAI y los colaboradores del proyecto. Licencia MIT, conservada. El código no ha cambiado desde el punto de fork (15 de noviembre de 2026); las aportaciones de OVIA se limitan a este encabezado y a los metadatos del repositorio.
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+
+CrewAI es un marco de Python de código abierto para construir flujos multiagente listos para producción, con Crews para la colaboración autónoma y Flows para un control preciso y dirigido por eventos. Ocupa el centro de nuestra colección de agentes de IA: la orquestación multiagente es el patrón sobre el que se construyen nuestras operaciones gestionadas, y este marco es su implementación abierta más utilizada. Lo guardamos como referencia de trabajo para los sistemas en tripulación: roles, contexto compartido y la frontera entre colaboración autónoma y control determinista.
+
+---
+<p align="center">
   
 
   
