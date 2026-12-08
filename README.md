@@ -14,7 +14,7 @@ CrewAI is an open-source Python framework for building production-ready multi-ag
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 CrewAI sits at the centre of the OVIA collection for AI agents: multi-agent orchestration is the pattern our managed operations are built on, and this framework is the most widely used open implementation of it. We keep the fork as the working reference for crew-shaped systems: role design, context sharing between agents, and the boundary between autonomous collaboration (Crews) and deterministic control (Flows) are the questions every multi-agent engagement turns on, and they are all exercised here.
 
@@ -28,7 +28,7 @@ CrewAI was selected from the OVIA standing shortlist and approved on November 15
 
 CrewAI est le fork, par Ovia Inc, de [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), un cadre pour orchestrer des agents IA autonomes qui jouent des rôles. Crédit en amont : l'équipe CrewAI et les contributeurs du projet. Licence MIT, conservée. Le code est inchangé depuis le point de fork (15 novembre 2026); les ajouts d'OVIA se limitent à cet en-tête et aux métadonnées du dépôt.
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 CrewAI est un cadre Python libre pour construire des flux multi-agents prêts pour la production, avec les Crews pour la collaboration autonome et les Flows pour un contrôle précis, piloté par les événements. Il occupe le centre de notre collection d'agents IA : l'orchestration multi-agent est le motif sur lequel reposent nos opérations gérées, et ce cadre en est l'implémentation libre la plus utilisée. Nous le gardons comme référence de travail pour les systèmes en équipage : rôles, partage de contexte et frontière entre collaboration autonome et contrôle déterministe.
 
@@ -36,7 +36,7 @@ CrewAI est un cadre Python libre pour construire des flux multi-agents prêts po
 
 CrewAI es el fork, por Ovia Inc, de [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), un marco para orquestar agentes de IA autónomos que interpretan roles. Crédito original: el equipo de CrewAI y los colaboradores del proyecto. Licencia MIT, conservada. El código no ha cambiado desde el punto de fork (15 de noviembre de 2026); las aportaciones de OVIA se limitan a este encabezado y a los metadatos del repositorio.
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 CrewAI es un marco de Python de código abierto para construir flujos multiagente listos para producción, con Crews para la colaboración autónoma y Flows para un control preciso y dirigido por eventos. Ocupa el centro de nuestra colección de agentes de IA: la orquestación multiagente es el patrón sobre el que se construyen nuestras operaciones gestionadas, y este marco es su implementación abierta más utilizada. Lo guardamos como referencia de trabajo para los sistemas en tripulación: roles, contexto compartido y la frontera entre colaboración autónoma y control determinista.
 
